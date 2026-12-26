@@ -1,0 +1,16 @@
+{
+  "name": "perf4mers",
+  "owner": {
+    "name": "Perf4mers"
+  },
+  "metadata": {
+    "description": "The Perf4mers plugin for Claude: the Perf4mers connector and the skill to write plans in the Perf4mers language."
+  },
+  "plugins": [
+    {
+      "name": "perf4mers",
+      "source": "./",
+      "description": "Connects Claude to your Perf4mers coach account and teaches it to write training plans, cycles and sessions in the Perf4mers language."
+    }
+  ]
+}

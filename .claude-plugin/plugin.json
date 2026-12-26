@@ -1,0 +1,21 @@
+{
+  "name": "perf4mers",
+  "displayName": "Perf4mers",
+  "version": "1.0.0",
+  "description": "Connects Claude to your Perf4mers coach account and teaches it to write training plans, cycles and sessions in the Perf4mers language.",
+  "author": {
+    "name": "Perf4mers"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "perf4mers",
+    "coaching",
+    "training plan"
+  ],
+  "mcpServers": {
+    "perf4mers": {
+      "type": "http",
+      "url": "https://coach-api.perf4mers.com/mcp"
+    }
+  }
+}
